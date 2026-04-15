@@ -1,0 +1,30 @@
+#divPrincipal {
+display: flex;
+background-color: rgb(35, 223, 230);
+color: rgb(0, 0, 0);
+text-align: center;
+height: 500px;
+justify-content: center;
+align-items: center;
+
+background-position: center;
+background-size: cover;
+}
+
+#gridContenedor{
+display: grid;
+grid-template-columns: auto auto auto auto auto;
+gap: 5px;
+grid-template-rows: 200px 600px;
+
+}
+#gridContenedor> div  {
+background-color: rgb(221, 216, 216);
+
+height: 80px;
+text-align: center;
+padding: 30px;
+font-size: 25px;
+}
+
+
